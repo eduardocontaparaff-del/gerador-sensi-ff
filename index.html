@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Gerador de Sensibilidade FF</title>
+
+<style>
+
+body{
+background:#0f0f0f;
+color:white;
+font-family:Arial;
+text-align:center;
+padding-top:60px;
+}
+
+h1{
+color:#ff9900;
+}
+
+button{
+background:#ff9900;
+border:none;
+padding:15px 30px;
+font-size:18px;
+border-radius:10px;
+cursor:pointer;
+}
+
+button:hover{
+background:#ffaa22;
+}
+
+.resultado{
+margin-top:30px;
+font-size:22px;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h1>Gerador de Sensibilidade Free Fire</h1>
+
+<button onclick="gerar()">Gerar Sensibilidade</button>
+
+<div class="resultado">
+
+<p>Geral: <span id="geral">-</span></p>
+<p>Red Dot: <span id="red">-</span></p>
+<p>Mira 2x: <span id="dois">-</span></p>
+<p>Mira 4x: <span id="quatro">-</span></p>
+<p>AWM: <span id="awm">-</span></p>
+<p>Olhadinha: <span id="olho">-</span></p>
+
+</div>
+
+<script>
+
+function gerar(){
+
+document.getElementById("geral").innerText = Math.floor(Math.random()*200);
+document.getElementById("red").innerText = Math.floor(Math.random()*200);
+document.getElementById("dois").innerText
